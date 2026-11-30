@@ -114,6 +114,8 @@ export type Service = {
   slug: string;
   index: string;
   title: string;
+  /** Product name shown under the page title. */
+  subtitle?: string;
   short: string;
   summary: string;
   lead: string;

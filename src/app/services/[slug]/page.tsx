@@ -182,6 +182,7 @@ export default async function ServicePage({ params }: Props) {
             <div>
               <p className="kicker">服務項目 {service.index}</p>
               <h1>{service.title}</h1>
+              {service.subtitle ? <p className="service-subtitle">{service.subtitle}</p> : null}
               <p className="lede">{service.lead}</p>
               <div className="hero-actions service-hero-actions">
                 <Link className="btn btn-primary" href="/contact">

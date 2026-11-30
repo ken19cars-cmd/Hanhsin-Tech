@@ -4,11 +4,12 @@ export const esg: Service = {
   slug: "esg",
   index: "04",
   title: "企業ESG永續應用",
+  subtitle: "Hang Of ESG（HoESG）",
   short: "Hang Of ESG（HoESG）把財報、年報、盤查與永續報告書收成同一套環境、社會、治理指標。",
   summary:
     "HoESG 讀取合併財報、年報、內控、溫室氣體盤查與永續報告書，算出環境、社會、治理分數，並用同一份底稿編報告書。",
   lead:
-    "Hang Of ESG（HoESG）讓永續揭露不用從零整理。企業手上的合併財報、年報、內控聲明、永續報告書和溫室氣體盤查，放進同一套底稿，就能算出環境、社會、治理分數。財務表現與永續成績同頁呈現，每個數字都標得出來源，開會、出報告、接受稽核看的是同一份結果。GRI、TCFD、SASB、IFRS 與 ESRS 也沿用這一套指標，換一個框架，不必重算一遍。",
+    "永續揭露不用從零整理。企業手上的合併財報、年報、內控聲明、永續報告書和溫室氣體盤查，放進同一套底稿，就能算出環境、社會、治理分數。財務表現與永續成績同頁呈現，每個數字都標得出來源，開會、出報告、接受稽核看的是同一份結果。GRI、TCFD、SASB、IFRS 與 ESRS 也沿用這一套指標，換一個框架，不必重算一遍。",
   image: "/systems/hoesg-overview.png",
   imageAlt: "Hang Of ESG 企業ESG永續儀表板",
   purpose: {
