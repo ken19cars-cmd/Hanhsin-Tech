@@ -66,18 +66,22 @@ export default function HomePage() {
         />
         <div className="ad-hero-shade" />
         <div className="shell ad-hero-copy">
-          <p className="eyebrow">{company.nameZh}</p>
-          <h1>不動產開發與永續管理的應用系統</h1>
-          <p>
-            地政資料、平面圖說、工程履約、建築標章和企業 ESG，用自行開發的系統處理。每個數字都能回溯來源。
-          </p>
-          <div className="hero-actions">
-            <Link className="btn btn-primary" href="/services">
-              五大系統應用
-            </Link>
-            <Link className="btn btn-ghost" href="/contact">
-              預約系統展示
-            </Link>
+          <div>
+            <p className="eyebrow">{company.nameZh}</p>
+            <h1>不動產開發與永續管理的應用系統</h1>
+          </div>
+          <div className="ad-hero-side">
+            <p>
+              地政資料、平面圖說、工程履約、建築標章和企業 ESG，用自行開發的系統處理。每個數字都能回溯來源。
+            </p>
+            <div className="hero-actions">
+              <Link className="btn btn-primary" href="/services">
+                五大系統應用
+              </Link>
+              <Link className="btn btn-ghost" href="/contact">
+                預約系統展示
+              </Link>
+            </div>
           </div>
         </div>
       </section>
