@@ -222,15 +222,5 @@ export const gis: Service = {
       alt: "地理資訊統計看板",
       caption: "條件篩選、縣市統計與案件落點",
     },
-    {
-      src: "/systems/gis-map-home.png",
-      alt: "圖層瀏覽地圖",
-      caption: "公開資料圖層與案件落點瀏覽",
-    },
-    {
-      src: "/systems/gis-cases-map.png",
-      alt: "案件條件篩選地圖",
-      caption: "依縣市、狀態與類型篩選，對照基地條件",
-    },
   ],
 };

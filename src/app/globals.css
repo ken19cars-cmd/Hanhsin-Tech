@@ -2373,9 +2373,12 @@ a.nav-group-title:hover {
 }
 
 @media (min-width: 901px) {
-  .system-card:only-child {
+  .system-grid-compact {
+    justify-items: center;
+  }
+
+  .system-grid-compact .system-card {
     width: 50%;
-    justify-self: center;
   }
 }
 

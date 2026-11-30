@@ -159,8 +159,8 @@ export default function HomePage() {
             <HeroCarousel
               className="home-carousel"
               slides={services.map((service) => ({
-                src: `/hero/concept-${service.slug}.webp`,
-                alt: `${service.title}系統概念示意圖`,
+              src: service.image,
+              alt: service.imageAlt,
                 index: service.index,
                 title: service.title,
                 text: service.short,

@@ -139,6 +139,7 @@ function buildSections(service: Service): Section[] {
       title: "實際工作介面參考",
       body: (
         <MediaLightbox
+          className={service.slug === "esg" ? "system-grid system-grid-compact" : undefined}
           items={service.systems.map((shot) => ({
             src: shot.src,
             alt: shot.alt,

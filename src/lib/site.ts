@@ -20,8 +20,6 @@ const motionClips = new Set([
   "green-esg-page",
   "green-cert-logos",
   "gis-wallpaper-map",
-  "gis-map-home",
-  "gis-cases-map",
   "esg-platform",
   "drawings-floorplan-ui",
   "drawings-studio-plan",
