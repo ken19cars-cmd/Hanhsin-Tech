@@ -159,6 +159,7 @@ export default function HomePage() {
             <h2>五個系統的工作介面</h2>
           </div>
           <HeroCarousel
+            className="home-carousel"
             slides={services.map((service) => ({
               src: `/hero/concept-${service.slug}.webp`,
               alt: `${service.title}系統概念示意圖`,

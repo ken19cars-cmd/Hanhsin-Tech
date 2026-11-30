@@ -18,7 +18,13 @@ export type HeroSlide = {
 
 const INTERVAL_MS = 5500;
 
-export default function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
+export default function HeroCarousel({
+  slides,
+  className = "",
+}: {
+  slides: HeroSlide[];
+  className?: string;
+}) {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
   // Bumped on resume so the tab progress bar restarts in step with the new timer.
@@ -50,7 +56,7 @@ export default function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
 
   return (
     <div
-      className={`hero-carousel${paused ? " is-paused" : ""}`}
+      className={`hero-carousel${className ? ` ${className}` : ""}${paused ? " is-paused" : ""}`}
       role="region"
       aria-roledescription="carousel"
       aria-label="五大系統應用概念圖"
