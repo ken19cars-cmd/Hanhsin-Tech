@@ -90,7 +90,7 @@ export default function HomePage() {
         <div className="shell">
           <div className="section-head left">
             <p className="kicker">系統應用</p>
-            <h2>五個系統，各自處理一段資料</h2>
+            <h2>五大系統，多元應用</h2>
           </div>
           <div className="ad-scenes">
             {scenes.map((scene) => {
