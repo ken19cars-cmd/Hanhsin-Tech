@@ -902,6 +902,73 @@ a.nav-group-title:hover {
   max-width: 40rem;
 }
 
+.home-block {
+  padding-top: 1.45rem;
+}
+
+.home-block .section-head {
+  margin-bottom: 0.75rem;
+}
+
+.home-pair-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 0.95fr);
+  gap: 1rem 1.5rem;
+  align-items: start;
+}
+
+.home-pair .home-carousel {
+  max-width: none;
+}
+
+.home-pair .hc-frame {
+  aspect-ratio: 16 / 10;
+  border-radius: 16px;
+  box-shadow: 0 14px 32px rgba(10, 63, 99, 0.12);
+}
+
+.home-pair .hc-caption {
+  margin-top: 0.55rem;
+  padding: 0.55rem 0.75rem;
+}
+
+.home-pair .hc-tabs {
+  gap: 0.35rem;
+  margin-top: 0.55rem;
+}
+
+.home-pair .hc-tab {
+  padding: 0.4rem 0.15rem 0.55rem;
+  font-size: 0.75rem;
+}
+
+.home-pair .hc-tab-full {
+  display: none;
+}
+
+.home-pair .hc-tab-short {
+  display: inline;
+}
+
+.home-pair .service-orbit {
+  gap: 0.35rem;
+}
+
+.home-pair .service-orbit-item {
+  padding: 0.62rem 0.75rem 0.62rem 0.65rem;
+  border-radius: 14px;
+}
+
+.home-pair .service-orbit-copy h3 {
+  margin-bottom: 0.12rem;
+  font-size: 1rem;
+}
+
+.home-pair .service-orbit-copy p {
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
 .hc-frame {
   position: relative;
   aspect-ratio: 3 / 2;
@@ -4547,13 +4614,13 @@ a.nav-group-title:hover {
 }
 
 .ad-scene-sec {
-  padding-top: 2.4rem;
+  padding-top: 1.35rem;
 }
 
 .ad-scenes {
   display: grid;
   grid-template-columns: 1.35fr 1fr 1fr;
-  grid-template-rows: 18rem 16rem;
+  grid-template-rows: 13.5rem 12rem;
   gap: 0.8rem;
 }
 
@@ -4633,11 +4700,15 @@ a.nav-group-title:hover {
   .ad-scene:first-child {
     grid-column: 1 / -1;
     grid-row: auto;
-    min-height: 18rem;
+    min-height: 13rem;
   }
 
   .ad-scene {
-    min-height: 14rem;
+    min-height: 11rem;
+  }
+
+  .home-pair-grid {
+    grid-template-columns: 1fr;
   }
 }
 

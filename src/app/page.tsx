@@ -86,7 +86,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section ad-scene-sec">
+      <section className="section home-block ad-scene-sec">
         <div className="shell">
           <div className="section-head left">
             <p className="kicker">系統應用</p>
@@ -113,7 +113,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section home-block">
         <div className="shell">
           <div className="intro-block intro-block-wide">
             <p className="kicker">關於翰欣</p>
@@ -141,40 +141,39 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section">
-        <div className="shell">
-          <div className="section-head left">
-            <p className="kicker">服務項目</p>
-            <h2>五大系統應用</h2>
-            <p className="section-desc">依需求單點導入，也可逐步串接成完整流程。</p>
+      <section className="section home-block home-pair">
+        <div className="shell home-pair-grid">
+          <div>
+            <div className="section-head left">
+              <p className="kicker">服務項目</p>
+              <h2>五大系統應用</h2>
+              <p className="section-desc">依需求單點導入，也可逐步串接成完整流程。</p>
+            </div>
+            <ServiceOrbit />
           </div>
-          <ServiceOrbit />
+          <div>
+            <div className="section-head left">
+              <p className="kicker">系統畫面</p>
+              <h2>五個系統的工作介面</h2>
+            </div>
+            <HeroCarousel
+              className="home-carousel"
+              slides={services.map((service) => ({
+                src: `/hero/concept-${service.slug}.webp`,
+                alt: `${service.title}系統概念示意圖`,
+                index: service.index,
+                title: service.title,
+                text: service.short,
+                tab: heroTabs[service.slug]?.[0] ?? service.title,
+                tabShort: heroTabs[service.slug]?.[1] ?? service.index,
+                href: `/services/${service.slug}`,
+              }))}
+            />
+          </div>
         </div>
       </section>
 
-      <section className="section">
-        <div className="shell">
-          <div className="section-head left">
-            <p className="kicker">系統畫面</p>
-            <h2>五個系統的工作介面</h2>
-          </div>
-          <HeroCarousel
-            className="home-carousel"
-            slides={services.map((service) => ({
-              src: `/hero/concept-${service.slug}.webp`,
-              alt: `${service.title}系統概念示意圖`,
-              index: service.index,
-              title: service.title,
-              text: service.short,
-              tab: heroTabs[service.slug]?.[0] ?? service.title,
-              tabShort: heroTabs[service.slug]?.[1] ?? service.index,
-              href: `/services/${service.slug}`,
-            }))}
-          />
-        </div>
-      </section>
-
-      <section className="section">
+      <section className="section home-block">
         <div className="shell">
           <div className="section-head left">
             <p className="kicker">畫面預覽</p>
@@ -192,7 +191,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section home-block">
         <div className="shell">
           <div className="cta-panel cta-panel-tech">
             <div>
