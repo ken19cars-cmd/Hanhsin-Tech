@@ -9,6 +9,7 @@ import {
   AudienceGrid,
   CapabilityDetail,
   DriverGrid,
+  FrameworkBar,
   FaqList,
   LabelCatalog,
   Pipeline,
@@ -55,6 +56,15 @@ function buildSections(service: Service): Section[] {
         <>
           <h3 className="svc-subhead">{service.driverHeading ?? "法規與趨勢"}</h3>
           <DriverGrid items={service.drivers} />
+          {service.frameworks?.length ? (
+            <>
+              <h3 className="svc-subhead">揭露框架</h3>
+              <p className="framework-lead">
+                同一套指標可對到下列框架，依公司適用情形勾選。
+              </p>
+              <FrameworkBar items={service.frameworks} />
+            </>
+          ) : null}
           <h3 className="svc-subhead">導入後的改變</h3>
           <div className="outcome-strip">
             {service.outcomes.map((item) => (

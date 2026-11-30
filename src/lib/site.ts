@@ -6,6 +6,7 @@ export type {
   Driver,
   Faq,
   FlowStage,
+  Framework,
   LabelFamily,
   LabelItem,
   Module,

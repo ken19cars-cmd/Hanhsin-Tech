@@ -13,7 +13,7 @@ export const esg: Service = {
   imageAlt: "Hang Of ESG 企業ESG永續應用系統總覽",
   purpose: {
     heading: "財務數字和永續分數用同一套底稿",
-    text: "HoESG 的工作分成四段：蒐集年度資料、對應指標、呈現成果、編製報告書。來源文件進來之後，系統依環境、社會、治理計算分數，並把營業收入、稅後淨利、研發費用、綠色資本支出和排放強度排在同一塊看板上。每個數字都註明來自哪一張表或哪一份清冊，切換年度時分數軌跡一起更新。現行要對的法規主要有四類：永續報告書、溫室氣體盤查與確信、IFRS 永續揭露準則，以及年報與內部控制。",
+    text: "HoESG 的工作分成四段：蒐集年度資料、對應指標、呈現成果、編製報告書。來源文件進來之後，系統依環境、社會、治理計算分數，並把營業收入、稅後淨利、研發費用、綠色資本支出和排放強度排在同一塊看板上。每個數字都註明來自哪一張表或哪一份清冊，切換年度時分數軌跡一起更新。同一套指標再對到 GRI、TCFD、SASB、IFRS S1／S2 與 ESRS，依公司實際適用的框架勾選。",
   },
   driverHeading: "現行法規",
   drivers: [
@@ -35,11 +35,42 @@ export const esg: Service = {
       text: "依資本額分階段完成溫室氣體盤查並取得確信。排放量要能回到活動數據、係數與清冊。",
       source: "金融監督管理委員會《上市櫃公司永續發展路徑圖》",
     },
+  ],
+  frameworks: [
     {
-      figure: "IFRS",
-      title: "永續揭露準則",
-      text: "上市櫃公司自 2026 年起依實收資本額分階段適用 IFRS S1、S2，揭露永續與氣候相關資訊。",
-      source: "金融監督管理委員會 我國接軌 IFRS 永續揭露準則藍圖",
+      name: "GRI",
+      status: "on",
+      statusLabel: "適用",
+      tone: "green",
+      scope: "全體上市櫃",
+    },
+    {
+      name: "TCFD",
+      status: "phased",
+      statusLabel: "分階段",
+      tone: "navy",
+      scope: "全體專章，鋼鐵／水泥提前",
+    },
+    {
+      name: "SASB",
+      status: "voluntary",
+      statusLabel: "自願",
+      tone: "slate",
+      scope: "本業自願",
+    },
+    {
+      name: "IFRS S1／S2",
+      status: "phased",
+      statusLabel: "分階段",
+      tone: "green",
+      scope: "第一階段，不依產業",
+    },
+    {
+      name: "ESRS",
+      status: "off",
+      statusLabel: "不適用",
+      tone: "slate",
+      scope: "歐盟強制，若有需要請勾選",
     },
   ],
   audiences: [
@@ -127,7 +158,7 @@ export const esg: Service = {
       purpose:
         "報告書、確信和投資人提問不該各維護一份試算表。HoESG 編報告書時沿用儀表板上已對上來源的數字。",
       how: [
-        "指標可對到 GRI、SASB、IFRS S1／S2 與交易所要求的揭露項目。",
+        "指標可對到 GRI、TCFD、SASB、IFRS S1／S2 與 ESRS，以及交易所要求的揭露項目。各框架依適用情形決定是否納入。",
         "產出報告書數據表時，附上公式、來源文件和修改紀錄。",
         "確信範圍內的佐證可依指標匯出，不用再從各部門蒐一次。",
       ],

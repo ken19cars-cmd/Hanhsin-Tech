@@ -5,6 +5,7 @@ import type {
   Driver,
   Faq,
   FlowStage,
+  Framework,
   LabelFamily,
   LabelItem,
   Module,
@@ -122,6 +123,22 @@ export function DriverGrid({ items }: { items: Driver[] }) {
         </article>
       ))}
     </div>
+  );
+}
+
+export function FrameworkBar({ items }: { items: Framework[] }) {
+  return (
+    <ul className="framework-bar">
+      {items.map((item) => (
+        <li key={item.name} className={`framework framework-${item.tone}`}>
+          <div className="framework-top">
+            <strong>{item.name}</strong>
+            <span>{item.statusLabel}</span>
+          </div>
+          <p>{item.scope}</p>
+        </li>
+      ))}
+    </ul>
   );
 }
 

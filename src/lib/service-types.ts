@@ -91,6 +91,17 @@ export type Driver = {
   source: string;
 };
 
+/** A disclosure framework the product can map indicators to. */
+export type Framework = {
+  name: string;
+  /** on 適用, phased 分階段, voluntary 自願, off 不適用 */
+  status: "on" | "phased" | "voluntary" | "off";
+  statusLabel: string;
+  /** Bar color used in the product: 適用與 IFRS 為綠，TCFD 為深藍，自願與不適用為灰。 */
+  tone: "green" | "navy" | "slate";
+  scope: string;
+};
+
 export type SystemShot = {
   src: string;
   alt: string;
@@ -112,6 +123,8 @@ export type Service = {
   /** Heading above the driver cards. Defaults to 法規與趨勢. */
   driverHeading?: string;
   drivers: Driver[];
+  /** Disclosure frameworks covered by the product, when it maps more than one. */
+  frameworks?: Framework[];
   /** Certification catalog, shown as its own section when present. */
   catalog?: LabelFamily[];
   audiences: Module[];
