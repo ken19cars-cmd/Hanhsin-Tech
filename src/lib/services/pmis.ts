@@ -9,8 +9,8 @@ export const pmis: Service = {
     "以案件主檔與契約工項為核心，管理履約期間的公文、送審、會議決議、缺失改善、進度與付款節點。",
   lead:
     "公共工程、都市更新與促參案進入履約階段後，主辦機關、PCM、監造、設計與營造廠之間每天都有公文、送審與查核往來。PMIS 以案件主檔與契約工項為骨架，每一筆資料都綁定責任單位、期限與版次，並由進度與估驗資料推算付款節點。",
-  image: "/systems/pmis-ai-workflow.png",
-  imageAlt: "PMIS 工程管理系統總覽",
+  image: "/systems/pmis/menu-desktop.png",
+  imageAlt: "PMIS 主選單，電腦、平板與手機同一套畫面",
   purpose: {
     heading: "履約過程的每一個決定，都查得到依據",
     text: "工程爭議、查核與計價時最常被問到的，是「這件事是誰、在什麼時候、依據哪一份文件決定的」。資料散在電子郵件、通訊軟體與紙本時，只能事後回頭拼湊。PMIS 把公文、送審、會議、缺失與估驗資料放進同一個案件主檔，每筆資料保留建立者、時間、版次與簽核紀錄，查核或爭議發生時可以直接回溯。",
@@ -241,19 +241,24 @@ export const pmis: Service = {
     "本服務整理管理資訊與督導底稿。結構安全、施工圖與簽證仍由建築師、專業技師與營造廠負責。",
   systems: [
     {
-      src: "/systems/pmis-ai-workflow.png",
-      alt: "PMIS 總覽作業畫面",
-      caption: "公文、進度、查核與任務清冊，依案件主檔集中查詢與追蹤",
+      src: "/systems/pmis/menu-desktop.png",
+      alt: "PMIS 主選單的電腦畫面",
+      caption: "主選單：公文、進度、查核與本週事項，電腦、平板、手機同一套欄位",
     },
     {
-      src: "/systems/pmis-system-ui.png",
-      alt: "進度儀表板與甘特",
-      caption: "預定／實際進度、甘特與風險清單，產出落後說明與督導摘要",
+      src: "/systems/pmis/progress-desktop.png",
+      alt: "PMIS 工程進度的電腦畫面",
+      caption: "工程進度：S 曲線、各期累計與工項差異",
     },
     {
-      src: "/systems/construction-site.png",
-      alt: "工程公開資訊與基地資料",
-      caption: "基地、契約與工期欄位一次對齊，供機關與專案團隊共用",
+      src: "/systems/pmis/members-desktop.png",
+      alt: "PMIS 成員管理的電腦畫面",
+      caption: "成員管理：各單位聯絡名冊與權限",
+    },
+    {
+      src: "/systems/pmis/letters-desktop.png",
+      alt: "PMIS 公文紀錄的電腦畫面",
+      caption: "公文紀錄：收發文、狀態與期限",
     },
   ],
 };

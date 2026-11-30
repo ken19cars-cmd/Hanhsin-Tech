@@ -925,7 +925,8 @@ a.nav-group-title:hover {
 }
 
 .hc-slide img {
-  object-fit: cover;
+  object-fit: contain;
+  background: #eaf4fb;
 }
 
 .hc-arrow {

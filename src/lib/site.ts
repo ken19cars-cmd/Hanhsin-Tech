@@ -14,9 +14,25 @@ export type {
   WorkStep,
 } from "@/lib/service-types";
 
+const motionClips = new Set([
+  "green-eewh-nine",
+  "green-esg-page",
+  "green-cert-logos",
+  "gis-wallpaper-map",
+  "gis-map-home",
+  "gis-cases-map",
+  "esg-ghg-inventory",
+  "esg-platform",
+  "esg-esg-report-cover",
+  "drawings-floorplan-ui",
+  "drawings-studio-plan",
+  "drawings-bim-ui",
+  "construction-site",
+]);
+
 function motionFor(src: string) {
   const base = src.split("/").pop()?.replace(/\.(png|jpg|jpeg|webp|svg)$/i, "") ?? "";
-  return `/systems/motion/${base}.mp4`;
+  return motionClips.has(base) ? `/systems/motion/${base}.mp4` : undefined;
 }
 
 export const company = {

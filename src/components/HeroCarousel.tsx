@@ -84,7 +84,8 @@ export default function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
               src={slide.src}
               alt={slide.alt}
               fill
-              sizes="(max-width: 980px) 100vw, 60vw"
+              quality={92}
+              sizes="(max-width: 980px) 100vw, 70vw"
               priority={index === 0}
             />
           </figure>
