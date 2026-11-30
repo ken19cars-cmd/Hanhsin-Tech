@@ -9,8 +9,8 @@ export const esg: Service = {
     "HoESG 讀取合併財報、年報、內控、溫室氣體盤查與永續報告書，算出環境、社會、治理分數，並用同一份底稿編報告書。",
   lead:
     "Hang Of ESG（HoESG）讓永續揭露不用從零整理。企業手上的合併財報、年報、內控聲明、永續報告書和溫室氣體盤查，放進同一套底稿，就能算出環境、社會、治理分數。財務表現與永續成績同頁呈現，每個數字都標得出來源，開會、出報告、接受稽核看的是同一份結果。GRI、TCFD、SASB、IFRS 與 ESRS 也沿用這一套指標，換一個框架，不必重算一遍。",
-  image: "/systems/hoesg-database.png",
-  imageAlt: "HoESG 法規與資料庫整合作業畫面",
+  image: "/systems/hoesg-overview.png",
+  imageAlt: "Hang Of ESG 企業ESG永續儀表板",
   purpose: {
     heading: "財務數字和永續分數用同一套底稿",
     text: "HoESG 的工作分成四段：蒐集年度資料、對應指標、呈現成果、編製報告書。來源文件進來之後，系統依環境、社會、治理計算分數，並把營業收入、稅後淨利、研發費用、綠色資本支出和排放強度排在同一塊看板上。每個數字都註明來自哪一張表或哪一份清冊，切換年度時分數軌跡一起更新。同一套指標再對到 GRI、TCFD、SASB、IFRS S1／S2 與 ESRS，依公司實際適用的框架勾選。",
@@ -240,9 +240,9 @@ export const esg: Service = {
     "HoESG 整理盤查、指標與揭露資料，不取代會計師確信、評鑑機構核定或法律意見。",
   systems: [
     {
-      src: "/systems/hoesg-database.png",
-      alt: "HoESG 法規與資料庫整合畫面",
-      caption: "法規與資料庫整合：輸入人力與訓練數據，右側即時演算，上方可切換 GRI、TCFD、SASB、IFRS S1／S2 與 ESRS",
+      src: "/systems/hoesg-overview.png",
+      alt: "Hang Of ESG 總覽儀表板",
+      caption: "HoESG 儀表板：綜合、環境、社會、治理分數，營收與淨利，以及四年軌跡",
     },
   ],
 };
