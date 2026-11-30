@@ -99,7 +99,7 @@ export type Framework = {
   statusLabel: string;
   /** Bar color used in the product: 適用與 IFRS 為綠，TCFD 為深藍，自願與不適用為灰。 */
   tone: "green" | "navy" | "slate";
-  scope: string;
+  logo: string;
 };
 
 export type SystemShot = {

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import PptIcon, { pptColors } from "@/components/PptIcons";
 import type {
@@ -135,7 +136,9 @@ export function FrameworkBar({ items }: { items: Framework[] }) {
             <strong>{item.name}</strong>
             <span>{item.statusLabel}</span>
           </div>
-          <p>{item.scope}</p>
+          <div className="framework-logo">
+            <Image src={item.logo} alt="" width={220} height={72} />
+          </div>
         </li>
       ))}
     </ul>
