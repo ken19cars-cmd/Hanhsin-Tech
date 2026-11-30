@@ -96,7 +96,7 @@ export const esg: Service = {
   modules: [
     {
       icon: "data",
-      title: "來源文件入板",
+      title: "法規與資料庫整合",
       text: "六類既有文件放進同一套年度底稿，點選即可切到對應頁面。",
       purpose:
         "財務、治理和永續資料原本散在不同報告。HoESG 不另做一份問卷，直接以公司已經產出的文件當來源。",
