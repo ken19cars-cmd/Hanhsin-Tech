@@ -11,7 +11,7 @@ const heroTabs: Record<string, [string, string]> = {
   pmis: ["PMIS 工程管理", "PMIS"],
   drawings: ["平面圖說辨識", "圖說"],
   green: ["建築標章評估", "標章"],
-  esg: ["HoESG", "HoESG"],
+  esg: ["企業ESG永續", "ESG"],
   gis: ["GIS 地理資訊", "GIS"],
 };
 
@@ -42,7 +42,7 @@ const scenes: { slug: string; image: string; alt: string; kicker: string; line: 
     image: "/ads/office.jpg",
     alt: "企業辦公室走廊與會議空間",
     kicker: "企業",
-    line: "盤查、指標和揭露進度，收在 HoESG 儀表板。",
+    line: "Hang Of ESG（HoESG）把財報與永續指標放在同一塊看板。",
   },
   {
     slug: "gis",
