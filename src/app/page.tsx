@@ -20,7 +20,7 @@ const scenes: { slug: string; image: string; alt: string; kicker: string; line: 
     slug: "pmis",
     image: "/services/pmis.jpg",
     alt: "工地人員站在樓板上查看鋼筋與管線",
-    kicker: "工地",
+    kicker: "工程",
     line: "公文、缺失和估驗，收在同一份進度。",
   },
   {
@@ -89,8 +89,8 @@ export default function HomePage() {
       <section className="section ad-scene-sec">
         <div className="shell">
           <div className="section-head left">
-            <p className="kicker">工作現場</p>
-            <h2>五個系統，對應五段工作</h2>
+            <p className="kicker">系統應用</p>
+            <h2>五個系統，各自處理一段資料</h2>
           </div>
           <div className="ad-scenes">
             {scenes.map((scene) => {

@@ -53,7 +53,7 @@ function buildSections(service: Service): Section[] {
       desc: service.purpose.text,
       body: (
         <>
-          <h3 className="svc-subhead">法規與趨勢</h3>
+          <h3 className="svc-subhead">{service.driverHeading ?? "法規與趨勢"}</h3>
           <DriverGrid items={service.drivers} />
           <h3 className="svc-subhead">導入後的改變</h3>
           <div className="outcome-strip">

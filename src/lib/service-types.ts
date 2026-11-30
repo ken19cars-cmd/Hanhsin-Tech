@@ -109,6 +109,8 @@ export type Service = {
   image: string;
   imageAlt: string;
   purpose: { heading: string; text: string };
+  /** Heading above the driver cards. Defaults to 法規與趨勢. */
+  driverHeading?: string;
   drivers: Driver[];
   /** Certification catalog, shown as its own section when present. */
   catalog?: LabelFamily[];
