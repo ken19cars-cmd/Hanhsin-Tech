@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useCallback, useEffect, useId, useState } from "react";
 import LightboxMotion from "@/components/LightboxMotion";
+import { markProduct } from "@/components/ProductName";
 
 export type GalleryItem = {
   src: string;
@@ -77,7 +78,7 @@ export default function MediaLightbox({ items, className }: Props) {
                 }
               />
             </div>
-            {item.caption ? <span className="system-card-caption">{item.caption}</span> : null}
+            {item.caption ? <span className="system-card-caption">{markProduct(item.caption)}</span> : null}
           </button>
         ))}
       </div>
@@ -105,7 +106,7 @@ export default function MediaLightbox({ items, className }: Props) {
                 <img className="lightbox-image" src={current.src} alt={current.alt} />
               )}
             </div>
-            {current.caption ? <p className="lightbox-caption">{current.caption}</p> : null}
+            {current.caption ? <p className="lightbox-caption">{markProduct(current.caption)}</p> : null}
             {items.length > 1 ? (
               <div className="lightbox-nav">
                 <button type="button" onClick={showPrev}>

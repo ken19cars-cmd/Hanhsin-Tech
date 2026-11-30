@@ -1223,13 +1223,27 @@ a.nav-group-title:hover {
 }
 
 .service-subtitle {
-  margin: 0 0 0.9rem;
-  color: var(--brand-600);
+  display: inline-block;
+  margin: 0.25rem 0 1rem;
+  padding: 0.38rem 0.95rem 0.46rem;
+  border-radius: 10px;
+  background: #0a78b4;
+  color: #fff;
   font-family: var(--font-display), "Sora", sans-serif;
-  font-size: clamp(1.45rem, 2.6vw, 2rem);
-  font-weight: 700;
+  font-size: clamp(1.65rem, 3vw, 2.2rem);
+  font-weight: 800;
   letter-spacing: 0.01em;
-  line-height: 1.25;
+  line-height: 1.2;
+  box-shadow: 0 10px 22px rgba(10, 120, 180, 0.28);
+}
+
+.product-name {
+  color: #fff;
+  background: #0a78b4;
+  font-weight: 800;
+  padding: 0.02em 0.32em;
+  border-radius: 4px;
+  white-space: nowrap;
 }
 
 .muted {

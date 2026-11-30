@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import PptIcon, { pptColors } from "@/components/PptIcons";
+import { markProduct } from "@/components/ProductName";
 import type {
   Capability,
   Driver,
@@ -29,7 +30,7 @@ export function SectionHead({ num, label, title, desc }: HeadProps) {
         <span>{label}</span>
       </p>
       <h2>{title}</h2>
-      {desc ? <p className="section-desc">{desc}</p> : null}
+      {desc ? <p className="section-desc">{markProduct(desc)}</p> : null}
     </div>
   );
 }
@@ -115,8 +116,8 @@ export function DriverGrid({ items }: { items: Driver[] }) {
       {items.map((item) => (
         <article key={item.title} className="driver">
           <strong className="driver-figure">{item.figure}</strong>
-          <h4>{item.title}</h4>
-          <p>{item.text}</p>
+          <h4>{markProduct(item.title)}</h4>
+          <p>{markProduct(item.text)}</p>
           <p className="driver-source">
             <span>依據</span>
             {item.source}
@@ -150,8 +151,8 @@ export function AudienceGrid({ items }: { items: Module[] }) {
     <div className="audience-grid">
       {items.map((item) => (
         <article key={item.title}>
-          <h4>{item.title}</h4>
-          <p>{item.text}</p>
+          <h4>{markProduct(item.title)}</h4>
+          <p>{markProduct(item.text)}</p>
         </article>
       ))}
     </div>
@@ -172,18 +173,18 @@ export function CapabilityDetail({ item, index }: { item: Capability; index: num
         </span>
         <div>
           <span className="cap-step">模組 {String(index + 1).padStart(2, "0")}</span>
-          <h3>{item.title}</h3>
-          <p>{item.text}</p>
+          <h3>{markProduct(item.title)}</h3>
+          <p>{markProduct(item.text)}</p>
         </div>
       </header>
       <div className="cap-body">
         <div className="cap-main">
           <h4>目的</h4>
-          <p>{item.purpose}</p>
+          <p>{markProduct(item.purpose)}</p>
           <h4>運作方式</h4>
           <ol className="cap-how">
             {item.how.map((step) => (
-              <li key={step}>{step}</li>
+              <li key={step}>{markProduct(step)}</li>
             ))}
           </ol>
         </div>
@@ -192,13 +193,13 @@ export function CapabilityDetail({ item, index }: { item: Capability; index: num
             <h4>檢核重點</h4>
             <ul>
               {item.checks.map((check) => (
-                <li key={check}>{check}</li>
+                <li key={check}>{markProduct(check)}</li>
               ))}
             </ul>
           </div>
           <div className="cap-box cap-output">
             <h4>產出</h4>
-            <p>{item.output}</p>
+            <p>{markProduct(item.output)}</p>
           </div>
         </aside>
       </div>
@@ -217,11 +218,11 @@ export function Pipeline({ stages }: { stages: FlowStage[] }) {
         >
           <div className="pipe-head">
             <span>{String(index + 1).padStart(2, "0")}</span>
-            {stage.title}
+            {markProduct(stage.title)}
           </div>
           <ul>
             {stage.items.map((item) => (
-              <li key={item}>{item}</li>
+              <li key={item}>{markProduct(item)}</li>
             ))}
           </ul>
         </li>
@@ -237,16 +238,16 @@ export function WorkflowSteps({ steps }: { steps: WorkStep[] }) {
         <li key={step.title} className="workflow-step">
           <span className="workflow-num">{String(index + 1).padStart(2, "0")}</span>
           <div className="workflow-body">
-            <h3>{step.title}</h3>
+            <h3>{markProduct(step.title)}</h3>
             <ul>
               {step.items.map((item) => (
-                <li key={item}>{item}</li>
+                <li key={item}>{markProduct(item)}</li>
               ))}
             </ul>
           </div>
           <p className="workflow-output">
             <span>您會拿到</span>
-            {step.output}
+            {markProduct(step.output)}
           </p>
         </li>
       ))}
@@ -259,8 +260,8 @@ export function FaqList({ items }: { items: Faq[] }) {
     <div className="faq-list">
       {items.map((item) => (
         <details key={item.q} className="faq-item">
-          <summary>{item.q}</summary>
-          <p>{item.a}</p>
+          <summary>{markProduct(item.q)}</summary>
+          <p>{markProduct(item.a)}</p>
         </details>
       ))}
     </div>

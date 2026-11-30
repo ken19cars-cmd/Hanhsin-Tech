@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import MediaLightbox from "@/components/MediaLightbox";
+import { markProduct } from "@/components/ProductName";
 import OpenableMedia from "@/components/OpenableMedia";
 import PptFlow from "@/components/PptFlow";
 import {
@@ -69,8 +70,8 @@ function buildSections(service: Service): Section[] {
           <div className="outcome-strip">
             {service.outcomes.map((item) => (
               <article key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
+                <h3>{markProduct(item.title)}</h3>
+                <p>{markProduct(item.text)}</p>
               </article>
             ))}
           </div>
@@ -127,7 +128,7 @@ function buildSections(service: Service): Section[] {
           <Pipeline stages={service.architecture.stages} />
           <ul className="arch-notes">
             {service.architecture.notes.map((note) => (
-              <li key={note}>{note}</li>
+              <li key={note}>{markProduct(note)}</li>
             ))}
           </ul>
         </>
@@ -183,7 +184,7 @@ export default async function ServicePage({ params }: Props) {
               <p className="kicker">服務項目 {service.index}</p>
               <h1>{service.title}</h1>
               {service.subtitle ? <p className="service-subtitle">{service.subtitle}</p> : null}
-              <p className="lede">{service.lead}</p>
+              <p className="lede">{markProduct(service.lead)}</p>
               <div className="hero-actions service-hero-actions">
                 <Link className="btn btn-primary" href="/contact">
                   立即洽詢
@@ -233,13 +234,13 @@ export default async function ServicePage({ params }: Props) {
               <h2>您會拿到什麼</h2>
               <ul>
                 {service.deliverables.map((item) => (
-                  <li key={item}>{item}</li>
+                  <li key={item}>{markProduct(item)}</li>
                 ))}
               </ul>
             </div>
             <div>
               <h2>使用說明</h2>
-              <p>{service.boundary}</p>
+              <p>{markProduct(service.boundary)}</p>
               <Link className="btn btn-primary" href="/contact">
                 有需求？聯絡我們
               </Link>

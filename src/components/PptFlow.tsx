@@ -1,5 +1,6 @@
 import Link from "next/link";
 import PptIcon, { pptColors } from "@/components/PptIcons";
+import { markProduct } from "@/components/ProductName";
 
 export type PptFlowItem = {
   title: string;
@@ -38,8 +39,8 @@ export default function PptFlow({
               {!compact ? (
                 <span className="ppt-flow-step">{String(index + 1).padStart(2, "0")}</span>
               ) : null}
-              <strong>{item.title}</strong>
-              {item.text ? <span className="ppt-flow-text">{item.text}</span> : null}
+              <strong>{markProduct(item.title)}</strong>
+              {item.text ? <span className="ppt-flow-text">{markProduct(item.text)}</span> : null}
             </span>
           </>
         );
