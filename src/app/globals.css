@@ -2279,6 +2279,15 @@ a.nav-group-title:hover {
   gap: 1rem;
 }
 
+.system-grid:has(.system-card:only-child) {
+  grid-template-columns: 1fr;
+}
+
+.system-card:only-child .system-card-media {
+  aspect-ratio: 1920 / 830;
+  min-height: 0;
+}
+
 .system-card,
 .system-card-button {
   margin: 0;

@@ -9,8 +9,8 @@ export const esg: Service = {
     "HoESG 讀取合併財報、年報、內控、溫室氣體盤查與永續報告書，算出環境、社會、治理分數，並用同一份底稿編報告書。",
   lead:
     "Hang Of ESG（HoESG）是企業 ESG 應用系統。合併財務報告、綜合損益表、公司年報、內部控制聲明書、永續報告書和溫室氣體盤查清冊放進同一套底稿後，科目與績效會對到環境、社會、治理。儀表板同時呈現綜合分數、財務數字和每個數字的來源文件，報告書與稽核沿用同一筆結果。",
-  image: "/systems/hoesg-overview.png",
-  imageAlt: "Hang Of ESG 企業ESG永續應用系統總覽",
+  image: "/systems/hoesg-database.png",
+  imageAlt: "HoESG 法規與資料庫整合作業畫面",
   purpose: {
     heading: "財務數字和永續分數用同一套底稿",
     text: "HoESG 的工作分成四段：蒐集年度資料、對應指標、呈現成果、編製報告書。來源文件進來之後，系統依環境、社會、治理計算分數，並把營業收入、稅後淨利、研發費用、綠色資本支出和排放強度排在同一塊看板上。每個數字都註明來自哪一張表或哪一份清冊，切換年度時分數軌跡一起更新。同一套指標再對到 GRI、TCFD、SASB、IFRS S1／S2 與 ESRS，依公司實際適用的框架勾選。",
@@ -240,24 +240,9 @@ export const esg: Service = {
     "HoESG 整理盤查、指標與揭露資料，不取代會計師確信、評鑑機構核定或法律意見。",
   systems: [
     {
-      src: "/systems/hoesg-overview.png",
-      alt: "Hang Of ESG 總覽儀表板",
-      caption: "HoESG 總覽：財報來源、E／S／G 分數與營收、淨利",
-    },
-    {
-      src: "/systems/hoesg-environment.png",
-      alt: "Hang Of ESG 環境指標",
-      caption: "環境頁：溫室氣體排放強度與再生能源占比，並標出來源",
-    },
-    {
-      src: "/systems/esg-ghg-inventory.jpg",
-      alt: "溫室氣體盤查文件",
-      caption: "盤查與來源文件可對回報告書與評鑑數字",
-    },
-    {
-      src: "/systems/esg-esg-report-cover.jpg",
-      alt: "永續報告書",
-      caption: "永續揭露與報告章節，對應可稽核的計算軌跡",
+      src: "/systems/hoesg-database.png",
+      alt: "HoESG 法規與資料庫整合畫面",
+      caption: "法規與資料庫整合：輸入人力與訓練數據，右側即時演算，上方可切換 GRI、TCFD、SASB、IFRS S1／S2 與 ESRS",
     },
   ],
 };
