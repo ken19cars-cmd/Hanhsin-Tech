@@ -65,7 +65,7 @@ export const serviceShortLabels: Record<string, string> = {
   pmis: "PMIS 工程管理",
   drawings: "平面圖說辨識",
   green: "建築標章評估",
-  esg: "ESG／資產評價",
+  esg: "HoESG",
   gis: "GIS 地理加值",
 };
 

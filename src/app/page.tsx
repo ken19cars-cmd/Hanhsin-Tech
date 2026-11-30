@@ -11,7 +11,7 @@ const heroTabs: Record<string, [string, string]> = {
   pmis: ["PMIS 工程管理", "PMIS"],
   drawings: ["平面圖說辨識", "圖說"],
   green: ["建築標章評估", "標章"],
-  esg: ["企業 ESG", "ESG"],
+  esg: ["HoESG", "HoESG"],
   gis: ["GIS 地理資訊", "GIS"],
 };
 
@@ -42,7 +42,7 @@ const scenes: { slug: string; image: string; alt: string; kicker: string; line: 
     image: "/ads/office.jpg",
     alt: "企業辦公室走廊與會議空間",
     kicker: "企業",
-    line: "盤查、報告和資產數字放在同一條資料鏈。",
+    line: "盤查、指標和揭露進度，收在 HoESG 儀表板。",
   },
   {
     slug: "gis",
@@ -124,7 +124,7 @@ export default function HomePage() {
                 {company.relation}。應用系統涵蓋不動產開發的五個工作面向：以 API
                 介接地政謄本、地價與都市計畫等政府資料；由平面圖說產出面積清冊、BIM
                 數量與蘊含碳；管理工程履約的公文、查核與估驗；試算綠建築、能效與低碳等標章指標；整理企業
-                ESG 揭露與資產評價。可依需求單點導入，也能共用同一份案件資料逐步串接。
+                ESG 揭露，並以 HoESG 儀表板追蹤進度。可依需求單點導入，也能共用同一份案件資料逐步串接。
               </p>
             </div>
           </div>

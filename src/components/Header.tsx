@@ -42,7 +42,7 @@ const menus: NavMenu[] = [
         links: [
           { label: "綠建築規劃與設計", href: moduleHref("green", "設計參數與指標試算") },
           { label: "碳盤查服務", href: moduleHref("esg", "溫室氣體盤查") },
-          { label: "永續低碳 ESG 全方位服務", href: "/services/esg" },
+          { label: "HoESG 永續數位儀表板", href: "/services/esg" },
         ],
       },
     ],
