@@ -2372,6 +2372,13 @@ a.nav-group-title:hover {
   width: 100%;
 }
 
+@media (min-width: 901px) {
+  .system-card:only-child {
+    width: 50%;
+    justify-self: center;
+  }
+}
+
 .system-card-button:hover,
 .openable-media:hover {
   border-color: rgba(10, 111, 161, 0.45);
