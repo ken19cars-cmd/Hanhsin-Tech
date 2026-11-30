@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import HeroCarousel from "@/components/HeroCarousel";
 import MediaLightbox from "@/components/MediaLightbox";
@@ -14,38 +15,97 @@ const heroTabs: Record<string, [string, string]> = {
   gis: ["GIS 地理資訊", "GIS"],
 };
 
+const scenes: { slug: string; image: string; alt: string; kicker: string; line: string }[] = [
+  {
+    slug: "pmis",
+    image: "/services/pmis.jpg",
+    alt: "工地人員站在樓板上查看鋼筋與管線",
+    kicker: "工地",
+    line: "公文、缺失和估驗，收在同一份進度。",
+  },
+  {
+    slug: "drawings",
+    image: "/services/drawings.jpg",
+    alt: "設計人員在圖桌上量測建築圖說",
+    kicker: "圖說",
+    line: "平面圖整理成面積、數量和蘊含碳。",
+  },
+  {
+    slug: "green",
+    image: "/ads/residence.jpg",
+    alt: "集合住宅外牆與陽台",
+    kicker: "標章",
+    line: "綠建築、能效、低碳，設計階段對得分。",
+  },
+  {
+    slug: "esg",
+    image: "/ads/office.jpg",
+    alt: "企業辦公室走廊與會議空間",
+    kicker: "企業",
+    line: "盤查、報告和資產數字放在同一條資料鏈。",
+  },
+  {
+    slug: "gis",
+    image: "/hero.jpg",
+    alt: "城市高層建築仰角",
+    kicker: "基地",
+    line: "地籍、地價和都市計畫，從政府資料接進來。",
+  },
+];
+
 export default function HomePage() {
   return (
     <>
-      <section className="home-hero">
-        <div className="shell home-hero-inner">
-          <div className="hero-copy">
-            <p className="eyebrow">{company.nameZh}</p>
-            <h1>不動產開發與永續管理的應用系統</h1>
-            <p className="lede">
-              從地政資料介接、平面圖說辨識、工程履約管理，到建築標章評估與企業 ESG 揭露，以自行開發的系統處理不動產開發各階段的資料工作，每個數字都能回溯來源。
-            </p>
-            <div className="hero-actions">
-              <Link className="btn btn-primary" href="/services">
-                五大系統應用
-              </Link>
-              <Link className="btn btn-ghost" href="/contact">
-                預約系統展示
-              </Link>
-            </div>
+      <section className="ad-hero">
+        <Image
+          src="/ads/facade.jpg"
+          alt="玻璃與金屬外牆的公共建築"
+          fill
+          priority
+          sizes="100vw"
+        />
+        <div className="ad-hero-shade" />
+        <div className="shell ad-hero-copy">
+          <p className="eyebrow">{company.nameZh}</p>
+          <h1>不動產開發與永續管理的應用系統</h1>
+          <p>
+            地政資料、平面圖說、工程履約、建築標章和企業 ESG，用自行開發的系統處理。每個數字都能回溯來源。
+          </p>
+          <div className="hero-actions">
+            <Link className="btn btn-primary" href="/services">
+              五大系統應用
+            </Link>
+            <Link className="btn btn-ghost" href="/contact">
+              預約系統展示
+            </Link>
           </div>
-          <HeroCarousel
-            slides={services.map((service) => ({
-              src: `/hero/concept-${service.slug}.webp`,
-              alt: `${service.title}系統概念示意圖`,
-              index: service.index,
-              title: service.title,
-              text: service.short,
-              tab: heroTabs[service.slug]?.[0] ?? service.title,
-              tabShort: heroTabs[service.slug]?.[1] ?? service.index,
-              href: `/services/${service.slug}`,
-            }))}
-          />
+        </div>
+      </section>
+
+      <section className="section ad-scene-sec">
+        <div className="shell">
+          <div className="section-head left">
+            <p className="kicker">工作現場</p>
+            <h2>五個系統，對應五段工作</h2>
+          </div>
+          <div className="ad-scenes">
+            {scenes.map((scene) => {
+              const service = services.find((item) => item.slug === scene.slug);
+              if (!service) return null;
+              return (
+                <Link key={scene.slug} className="ad-scene" href={`/services/${scene.slug}`}>
+                  <Image src={scene.image} alt={scene.alt} fill sizes="(max-width: 980px) 100vw, 34vw" />
+                  <span className="ad-scene-copy">
+                    <small>
+                      {service.index}　{scene.kicker}
+                    </small>
+                    <strong>{serviceShortLabels[scene.slug] ?? service.title}</strong>
+                    <em>{scene.line}</em>
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
         </div>
       </section>
 
@@ -85,6 +145,27 @@ export default function HomePage() {
             <p className="section-desc">依需求單點導入，也可逐步串接成完整流程。</p>
           </div>
           <ServiceOrbit />
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="shell">
+          <div className="section-head left">
+            <p className="kicker">系統畫面</p>
+            <h2>五個系統的工作介面</h2>
+          </div>
+          <HeroCarousel
+            slides={services.map((service) => ({
+              src: `/hero/concept-${service.slug}.webp`,
+              alt: `${service.title}系統概念示意圖`,
+              index: service.index,
+              title: service.title,
+              text: service.short,
+              tab: heroTabs[service.slug]?.[0] ?? service.title,
+              tabShort: heroTabs[service.slug]?.[1] ?? service.index,
+              href: `/services/${service.slug}`,
+            }))}
+          />
         </div>
       </section>
 
