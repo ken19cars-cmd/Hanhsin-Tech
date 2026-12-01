@@ -2377,6 +2377,10 @@ a.nav-group-title:hover {
   min-height: 0;
 }
 
+.system-grid-compact .system-card:only-child .system-card-media {
+  aspect-ratio: 2400 / 1940;
+}
+
 .system-card,
 .system-card-button {
   margin: 0;

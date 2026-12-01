@@ -243,7 +243,7 @@ export const esg: Service = {
     {
       src: "/systems/hoesg-overview.png",
       alt: "Hang Of ESG 總覽儀表板",
-      caption: "HoESG 儀表板：綜合、環境、社會、治理分數，營收與淨利，以及四年軌跡",
+      caption: "HoESG 儀表板：綜合、環境、社會、治理分數，財務數字、四年軌跡與指標讀數",
     },
   ],
 };
