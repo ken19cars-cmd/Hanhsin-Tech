@@ -246,44 +246,14 @@ export const pmis: Service = {
       caption: "儀表板：進度、管考與待辦",
     },
     {
-      src: "/systems/pmis/members-desktop.png",
-      alt: "PMIS 人員權限",
-      caption: "人員權限：主辦、PCM、設計監造與施工團隊",
-    },
-    {
-      src: "/systems/pmis/letters-in-desktop.png",
-      alt: "PMIS 公文收文",
-      caption: "公文收文：來文登錄、正副本與期限",
-    },
-    {
-      src: "/systems/pmis/letters-out-desktop.png",
-      alt: "PMIS 公文發文",
-      caption: "公文發文：發文登錄與關聯公文",
-    },
-    {
-      src: "/systems/pmis/meetings-desktop.png",
-      alt: "PMIS 會議管理",
-      caption: "會議管理：排程、議程與紀錄",
-    },
-    {
       src: "/systems/pmis/progress-desktop.png",
       alt: "PMIS 進度管理",
       caption: "進度管理：S 曲線與各期累計",
     },
     {
-      src: "/systems/pmis/audit-desktop.png",
-      alt: "PMIS 查核管理",
-      caption: "查核管理：督導、品質抽查與缺失改善",
-    },
-    {
-      src: "/systems/pmis/documents-desktop.png",
-      alt: "PMIS 文件管理",
-      caption: "文件管理：施工圖說瀏覽",
-    },
-    {
-      src: "/systems/pmis/procurement-desktop.png",
-      alt: "PMIS 採購發包",
-      caption: "採購發包：分包、變更與估驗",
+      src: "/systems/pmis/letters-in-desktop.png",
+      alt: "PMIS 公文收文",
+      caption: "公文收文：來文登錄、正副本與期限",
     },
     {
       src: "/systems/pmis/photos-desktop.png",
