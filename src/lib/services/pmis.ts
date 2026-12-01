@@ -9,8 +9,8 @@ export const pmis: Service = {
     "以案件主檔與契約工項為核心，管理履約期間的公文、送審、會議決議、缺失改善、進度與付款節點。",
   lead:
     "公共工程、都市更新與促參案進入履約階段後，主辦機關、PCM、監造、設計與營造廠之間每天都有公文、送審與查核往來。PMIS 以案件主檔與契約工項為骨架，每一筆資料都綁定責任單位、期限與版次，並由進度與估驗資料推算付款節點。",
-  image: "/systems/pmis/menu-desktop.png",
-  imageAlt: "PMIS 主選單，電腦、平板與手機同一套畫面",
+  image: "/systems/pmis/dashboard-desktop.png",
+  imageAlt: "PMIS 儀表板：進度、管考與待辦",
   purpose: {
     heading: "履約過程的每一個決定，都查得到依據",
     text: "工程爭議、查核與計價時最常被問到的，是「這件事是誰、在什麼時候、依據哪一份文件決定的」。資料散在電子郵件、通訊軟體與紙本時，只能事後回頭拼湊。PMIS 把公文、送審、會議、缺失與估驗資料放進同一個案件主檔，每筆資料保留建立者、時間、版次與簽核紀錄，查核或爭議發生時可以直接回溯。",
@@ -241,24 +241,54 @@ export const pmis: Service = {
     "本服務整理管理資訊與督導底稿。結構安全、施工圖與簽證仍由建築師、專業技師與營造廠負責。",
   systems: [
     {
-      src: "/systems/pmis/menu-desktop.png",
-      alt: "PMIS 主選單的電腦畫面",
-      caption: "主選單：公文、進度、查核與本週事項，電腦、平板、手機同一套欄位",
-    },
-    {
-      src: "/systems/pmis/progress-desktop.png",
-      alt: "PMIS 工程進度的電腦畫面",
-      caption: "工程進度：S 曲線、各期累計與工項差異",
+      src: "/systems/pmis/dashboard-desktop.png",
+      alt: "PMIS 儀表板",
+      caption: "儀表板：進度、管考與待辦",
     },
     {
       src: "/systems/pmis/members-desktop.png",
-      alt: "PMIS 成員管理的電腦畫面",
-      caption: "成員管理：各單位聯絡名冊與權限",
+      alt: "PMIS 人員權限",
+      caption: "人員權限：主辦、PCM、設計監造與施工團隊",
     },
     {
-      src: "/systems/pmis/letters-desktop.png",
-      alt: "PMIS 公文紀錄的電腦畫面",
-      caption: "公文紀錄：收發文、狀態與期限",
+      src: "/systems/pmis/letters-in-desktop.png",
+      alt: "PMIS 公文收文",
+      caption: "公文收文：來文登錄、正副本與期限",
+    },
+    {
+      src: "/systems/pmis/letters-out-desktop.png",
+      alt: "PMIS 公文發文",
+      caption: "公文發文：發文登錄與關聯公文",
+    },
+    {
+      src: "/systems/pmis/meetings-desktop.png",
+      alt: "PMIS 會議管理",
+      caption: "會議管理：排程、議程與紀錄",
+    },
+    {
+      src: "/systems/pmis/progress-desktop.png",
+      alt: "PMIS 進度管理",
+      caption: "進度管理：S 曲線與各期累計",
+    },
+    {
+      src: "/systems/pmis/audit-desktop.png",
+      alt: "PMIS 查核管理",
+      caption: "查核管理：督導、品質抽查與缺失改善",
+    },
+    {
+      src: "/systems/pmis/documents-desktop.png",
+      alt: "PMIS 文件管理",
+      caption: "文件管理：施工圖說瀏覽",
+    },
+    {
+      src: "/systems/pmis/procurement-desktop.png",
+      alt: "PMIS 採購發包",
+      caption: "採購發包：分包、變更與估驗",
+    },
+    {
+      src: "/systems/pmis/photos-desktop.png",
+      alt: "PMIS 影像紀錄",
+      caption: "影像紀錄：工地、空拍與會議影像",
     },
   ],
 };
