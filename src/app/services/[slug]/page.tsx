@@ -180,44 +180,58 @@ export default async function ServicePage({ params }: Props) {
       <section className="section service-detail">
         <div className="shell">
           <div className={`service-hero${service.highlights?.length ? " service-hero-highlights" : ""}`}>
-            <div>
+            <div className="service-hero-intro">
               <p className="kicker">服務項目 {service.index}</p>
               <h1>{service.title}</h1>
               {service.subtitle ? <p className="service-subtitle">{service.subtitle}</p> : null}
               <p className="lede">{markProduct(service.lead)}</p>
-              {service.highlights?.length ? (
+            </div>
+            {service.highlights?.length ? (
+              <>
+              <p className="hero-highlights-label">特色與優勢</p>
+              <div className="hero-highlight-row">
                 <div className="hero-highlights">
-                  <p className="hero-highlights-label">特色與優勢</p>
                   <ol>
                     {service.highlights.map((item, index) => (
                       <li key={item.title}>
                         <span>{String(index + 1).padStart(2, "0")}</span>
                         <div>
-                          <strong>{markProduct(item.title)}</strong>
-                          <p>{markProduct(item.text)}</p>
+                          <strong>{item.title}</strong>
+                          <p>{item.text}</p>
                         </div>
                       </li>
                     ))}
                   </ol>
                 </div>
-              ) : null}
-              <div className="hero-actions service-hero-actions">
-                <Link className="btn btn-primary" href="/contact">
-                  立即洽詢
-                </Link>
-                <Link className="btn btn-ghost" href="/services">
-                  全部服務
-                </Link>
+                <div className="service-hero-media">
+                  <OpenableMedia
+                    src={service.image}
+                    alt={service.imageAlt}
+                    motion={mediaMotion(service.image)}
+                    sizes="(max-width: 980px) 100vw, 46vw"
+                    priority
+                  />
+                </div>
               </div>
-            </div>
-            <div className="service-hero-media">
-              <OpenableMedia
-                src={service.image}
-                alt={service.imageAlt}
-                motion={mediaMotion(service.image)}
-                sizes="(max-width: 900px) 100vw, 46vw"
-                priority
-              />
+              </>
+            ) : (
+              <div className="service-hero-media">
+                <OpenableMedia
+                  src={service.image}
+                  alt={service.imageAlt}
+                  motion={mediaMotion(service.image)}
+                  sizes="(max-width: 980px) 100vw, 46vw"
+                  priority
+                />
+              </div>
+            )}
+            <div className="hero-actions service-hero-actions">
+              <Link className="btn btn-primary" href="/contact">
+                立即洽詢
+              </Link>
+              <Link className="btn btn-ghost" href="/services">
+                全部服務
+              </Link>
             </div>
           </div>
         </div>
