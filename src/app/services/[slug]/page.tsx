@@ -179,12 +179,28 @@ export default async function ServicePage({ params }: Props) {
     <>
       <section className="section service-detail">
         <div className="shell">
-          <div className="service-hero">
+          <div className={`service-hero${service.highlights?.length ? " service-hero-highlights" : ""}`}>
             <div>
               <p className="kicker">服務項目 {service.index}</p>
               <h1>{service.title}</h1>
               {service.subtitle ? <p className="service-subtitle">{service.subtitle}</p> : null}
               <p className="lede">{markProduct(service.lead)}</p>
+              {service.highlights?.length ? (
+                <div className="hero-highlights">
+                  <p className="hero-highlights-label">特色與優勢</p>
+                  <ol>
+                    {service.highlights.map((item, index) => (
+                      <li key={item.title}>
+                        <span>{String(index + 1).padStart(2, "0")}</span>
+                        <div>
+                          <strong>{markProduct(item.title)}</strong>
+                          <p>{markProduct(item.text)}</p>
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ) : null}
               <div className="hero-actions service-hero-actions">
                 <Link className="btn btn-primary" href="/contact">
                   立即洽詢

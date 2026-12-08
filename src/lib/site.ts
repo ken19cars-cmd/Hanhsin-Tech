@@ -36,7 +36,7 @@ export const company = {
   nameZh: "翰欣科技實業有限公司",
   nameEn: "Hanhsin-Tech",
   group: "皓欣不動產規劃顧問有限公司",
-  relation: "相關企業",
+  relation: "關係企業",
   tagline: "土地開發 × 智慧應用 × 永續科技",
   address: "臺北市松山區民權東路三段144號5樓之7",
   phoneDisplay: "02-2546-9208",

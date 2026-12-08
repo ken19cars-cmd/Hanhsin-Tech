@@ -130,6 +130,8 @@ export type Service = {
   /** Certification catalog, shown as its own section when present. */
   catalog?: LabelFamily[];
   audiences: Module[];
+  /** Customer-facing product advantages, shown under the hero when present. */
+  highlights?: Module[];
   outcomes: Module[];
   modules: Capability[];
   architecture: {

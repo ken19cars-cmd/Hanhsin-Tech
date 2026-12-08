@@ -42,7 +42,7 @@ const scenes: { slug: string; image: string; alt: string; kicker: string; line: 
     image: "/ads/office.jpg",
     alt: "企業辦公室走廊與會議空間",
     kicker: "企業",
-    line: "Hang Of ESG（HoESG）把財報與永續指標放在同一塊看板。",
+    line: "參數跟著新規走，每一分都算給你看，碳盤數字也不用再抄。",
   },
   {
     slug: "gis",
